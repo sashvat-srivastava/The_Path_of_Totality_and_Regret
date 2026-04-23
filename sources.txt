@@ -1,0 +1,11 @@
+totalSolarEclipse: https://science.nasa.gov/eclipses/media-resources/
+
+interestOverTime: https://ssl.gstatic.com/trends_nrtr/4356_RC01/embed_loader.js
+
+eclipsePath: https://svs.gsfc.nasa.gov/14474/
+
+geoMap: https://trends.google.com/trends/
+
+Eclipse-Nasa: https://svs.gsfc.nasa.gov/5123/
+
+US-Cities: https://simplemaps.com/data/us-cities
